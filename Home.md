@@ -5,4 +5,4 @@
 あなたの名前を入力して、診断ボタンを押してください。
 
 [こちらからどうぞ]
-(https://github.com//251zs02885-cmd/assessment)
+(https://251zs02885-cmd.github.io/assessment/assessment.html)
