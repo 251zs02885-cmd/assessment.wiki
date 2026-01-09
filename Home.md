@@ -6,4 +6,4 @@
 
 ## 診断結果
 
-[こちらからどうぞ](https://251zs02885-cmd.github.io/assessment/assessment.html)
+[こちらからどうぞ](https://github.com/251zs02885-cmd/assessment/wiki/Results)
